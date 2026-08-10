@@ -1,7 +1,7 @@
 # Workout Quest
 
 Workout Quest is an Computer Vision based fitness application that transforms workouts into an interactive experience using real-time computer vision.
-
+    `
 The application uses pose estimation to detect exercises, count repetitions, evaluate exercise form, and introduce game-inspired progression mechanics to make workouts more engaging.
 
 ## Features
